@@ -1,0 +1,6 @@
+# No external dependencies required for the starter reconciler.
+# Standard library only (csv, json, argparse, datetime).
+# For future AI extensions:
+# pandas>=2.0.0
+# scikit-learn>=1.3.0
+# sentence-transformers>=2.2.0

@@ -1,0 +1,6 @@
+date,amount,reference,description,counterparty
+2026-12-01,15000,INV-1001,Payment for Invoice INV-1001,ABC Traders
+2026-12-03,25000,REF-XYZ,UPI payment,XYZ Supplies
+2026-12-05,8500,INV-1003,Partial payment INV-1003,PQR Enterprises
+2026-12-10,32000,,Direct UPI,Unknown Vendor
+2026-12-12,15000,INV-1001,Duplicate check,ABC Traders
